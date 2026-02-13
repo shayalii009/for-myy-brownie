@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #ffe6f0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Start Screen */
+#start-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+#openBtn {
+  background: #ff6fa5;
+  color: white;
+  border: none;
+  padding: 18px 30px;
+  font-size: 20px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#openBtn:hover {
+  background: #ff4f93;
+}
+
+/* Heart */
+#heart-container {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.heart {
+  width: 120px;
+  height: 120px;
+  background: #ff4f93;
+  position: relative;
+  transform: rotate(-45deg);
+  animation: pop 1s ease forwards;
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  width: 120px;
+  height: 120px;
+  background: #ff4f93;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.heart::before {
+  top: -60px;
+  left: 0;
+}
+
+.heart::after {
+  left: 60px;
+  top: 0;
+}
+
+/* Letter */
+#letter {
+  position: absolute;
+  bottom: 8%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fff;
+  padding: 25px;
+  width: 320px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+#letter h2 {
+  color: #ff4f93;
+  margin-bottom: 10px;
+}
+
+/* Kisses */
+.kiss {
+  position: absolute;
+  font-size: 22px;
+  animation: floatUp 4s linear forwards;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Animations */
+@keyframes pop {
+  0% {
+    transform: scale(0) rotate(-45deg);
+  }
+  100% {
+    transform: scale(1) rotate(-45deg);
+  }
+}
+
+@keyframes floatUp {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-200px);
+  }
+}

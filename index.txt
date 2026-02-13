@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- First Page -->
+  <div id="start-screen">
+    <button id="openBtn">Open My Heart 💖</button>
+  </div>
+
+  <!-- Heart -->
+  <div id="heart-container" class="hidden">
+    <div class="heart"></div>
+  </div>
+
+  <!-- Kisses -->
+  <div id="kisses"></div>
+
+  <!-- Letter -->
+  <div id="letter" class="hidden">
+  <h2>Hellooo badmaaashh bacchee 💌</h2>
+
+  <p>
+    I don’t really know how to start this properly because whenever I think about you,
+    my thoughts get a little messy — but in a good way.
+  </p>
+
+  <p>
+    I know we’re not always together in the same place, but somehow you’re present
+    in the smallest parts of my day.<br><br>
+
+    In my random smiles.<br>
+    In my mood swings.<br>
+    In the songs I repeat without realising why.
+  </p>
+
+  <p>
+    This website isn’t perfect.<br>
+    It’s a little chaotic, a little silly, and honestly… very me.<br>
+    But I made it thinking about you, and that makes it special to me.
+  </p>
+
+  <p>
+    Thank you for being patient with me, for understanding me even when I don’t explain
+    things well, and for making distance feel a little less heavy.
+  </p>
+
+  <p>
+    Until I found you, I didn’t know how comforting love could feel.
+  </p>
+
+  <p class="signature">
+    Always you<br>
+    Always us<br><br>
+    <strong>happyy valentine’s dayy 💕</strong><br><br>
+    I love you so much myy mushroomm 🍄💖
+  </p>
+</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
